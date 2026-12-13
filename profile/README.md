@@ -79,11 +79,11 @@ Text in reading order, tables as cells, headings, figures and chunks a model can
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pdfluent/.github/main/profile/assets/odl-overall-dark.svg">
-    <img src="https://raw.githubusercontent.com/pdfluent/.github/main/profile/assets/odl-overall-light.svg" alt="opendataloader-bench overall score: PDFluent 1.6.0 auto 0.9289, opendataloader hybrid 0.907, PDFluent 1.6.0 fast 0.8869, nutrient 0.885, docling 0.882, marker 0.861, and eight more engines as published on the leaderboard" width="760"/>
+    <img src="https://raw.githubusercontent.com/pdfluent/.github/main/profile/assets/odl-overall-light.svg" alt="opendataloader-bench overall score: PDFluent 1.6.0 auto 0.9288, opendataloader hybrid 0.907, nutrient 0.885, docling 0.882, marker 0.861, unstructured hi_res 0.841, and seven more engines as published on the leaderboard" width="760"/>
   </picture>
 </p>
 
-PDFluent 1.6.0 with `quality="auto"` scores 0.9289 overall on opendataloader-bench (all 200 documents, `keep_furniture=True`, one run, measured 13 December 2026). The other engines are the scores published on the benchmark's leaderboard, not re-run by us. → [Benchmark results on pdfluent.com](https://pdfluent.com/benchmarks/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_benchmarks_chart) · [Full tables and how to reproduce](https://pdfluent.com/benchmarks/opendataloader-bench/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_odl) · [How we measure](https://pdfluent.com/benchmarks/how-we-measure/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_method)
+PDFluent 1.6.0 with `quality="auto"` scores 0.9288 overall on opendataloader-bench (all 200 documents, `keep_furniture=True`, one run, no confidence interval, Apple M1 Pro, macOS, 27 November 2026). The table structure score depends on the platform, so compare Mac against Mac. The other engines are the scores published on the benchmark's leaderboard, not re-run by us. → [Benchmark results on pdfluent.com](https://pdfluent.com/benchmarks/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_benchmarks_chart) · [Full tables and how to reproduce](https://pdfluent.com/benchmarks/opendataloader-bench/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_odl) · [How we measure](https://pdfluent.com/benchmarks/how-we-measure/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_method)
 
 ---
 
