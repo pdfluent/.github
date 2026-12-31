@@ -14,7 +14,7 @@
   <a href="https://www.npmjs.com/package/@pdfluent/node"><img src="https://img.shields.io/npm/v/%40pdfluent%2Fnode?label=npm&color=111111" alt="npm"/></a>
   <a href="https://www.nuget.org/packages/PDFluent"><img src="https://img.shields.io/nuget/v/PDFluent?label=NuGet&color=111111" alt="NuGet"/></a>
   <a href="https://maven.pdfluent.com"><img src="https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.pdfluent.com%2Fcom%2Fpdfluent%2Fpdfluent%2Fmaven-metadata.xml&label=Maven&color=111111" alt="Maven (maven.pdfluent.com)"/></a>
-  <a href="https://pdfluent.com/sdk/pricing/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=badge_license"><img src="https://img.shields.io/badge/SDK-MIT-111111" alt="SDK licence: MIT"/></a>
+  <a href="https://pdfluent.com/sdk/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=badge_license"><img src="https://img.shields.io/badge/SDK-MIT-111111" alt="SDK licence: MIT"/></a>
   <a href="https://pdfluent.com/download/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=badge_download"><img src="https://img.shields.io/badge/editor-free%20download-111111" alt="Editor: free download"/></a>
 </p>
 
@@ -58,7 +58,7 @@ Java is `com.pdfluent:pdfluent:1.6.0` from the PDFluent Maven repository at <htt
 
 From 1.6.0 the SDK is MIT licensed: every feature, no licence key, closed-source and SaaS use allowed. Releases up to and including 1.5.x keep the terms they were published under, AGPL-3.0 or the PDFluent Commercial Licence.
 
-→ [Source](https://github.com/pdfluent/pdfluent-sdk) · [Documentation](https://pdfluent.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=sdk_docs) · [Cookbook](https://pdfluent.com/cookbook/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=sdk_cookbook) · [Examples](https://github.com/pdfluent/examples) · [Release notes](https://github.com/pdfluent/pdfluent-sdk/releases) · [Licence](https://pdfluent.com/sdk/pricing/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=sdk_license) · [Website](https://pdfluent.com/sdk/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=sdk_page)
+→ [Source](https://github.com/pdfluent/pdfluent-sdk) · [Documentation](https://pdfluent.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=sdk_docs) · [Cookbook](https://pdfluent.com/cookbook/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=sdk_cookbook) · [Examples](https://github.com/pdfluent/examples) · [Release notes](https://github.com/pdfluent/pdfluent-sdk/releases) · [Licence (MIT)](https://github.com/pdfluent/pdfluent-sdk/blob/HEAD/LICENSE) · [Website](https://pdfluent.com/sdk/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=sdk_page)
 
 ---
 
@@ -76,22 +76,13 @@ Text in reading order, tables as cells, headings, figures and chunks a model can
 
 <b>Public benchmarks.</b> The harness, scorers and per-run results are open: <a href="https://github.com/pdfluent/pdfluent-bench"><code>pdfluent-bench</code></a>.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pdfluent/.github/main/profile/assets/odl-overall-dark.svg">
-    <img src="https://raw.githubusercontent.com/pdfluent/.github/main/profile/assets/odl-overall-light.svg" alt="opendataloader-bench overall score: PDFluent 1.6.0 auto 0.9288, opendataloader hybrid 0.907, nutrient 0.885, docling 0.882, marker 0.861, unstructured hi_res 0.841, and seven more engines as published on the leaderboard" width="760"/>
-  </picture>
-</p>
-
-PDFluent 1.6.0 with `quality="auto"` scores 0.9288 overall on opendataloader-bench (all 200 documents, `keep_furniture=True`, one run, no confidence interval, Apple M1 Pro, macOS, 27 November 2026). The table structure score depends on the platform, so compare Mac against Mac. The other engines are the scores published on the benchmark's leaderboard, not re-run by us. → [Benchmark results on pdfluent.com](https://pdfluent.com/benchmarks/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_benchmarks_chart) · [Full tables and how to reproduce](https://pdfluent.com/benchmarks/opendataloader-bench/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_odl) · [How we measure](https://pdfluent.com/benchmarks/how-we-measure/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=extract_method)
-
 ---
 
 ## Editor
 
-The editor is free for everyone, including commercial use, with no account and no subscription. Documents are processed entirely on your device, and the only automatic network request is an update check you can switch off in Settings.
+The editor is MIT licensed and free for everyone, including commercial use, with no account and no subscription. Documents are processed entirely on your device, and the only automatic network request is an update check you can switch off in Settings.
 
-**[Download for macOS and Windows](https://pdfluent.com/download/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=editor_download)** · [Microsoft Store](https://apps.microsoft.com/detail/xpdbxj6xrlfqk2) · `brew install --cask pdfluent-editor` (after `brew tap pdfluent/tap`) · [Source](https://github.com/pdfluent/pdfluent) · [Licence](https://pdfluent.com/license/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=editor_license)
+**[Download for macOS and Windows](https://pdfluent.com/download/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=editor_download)** · [Microsoft Store](https://apps.microsoft.com/detail/xpdbxj6xrlfqk2) · `brew install --cask pdfluent-editor` (after `brew tap pdfluent/tap`) · [Source](https://github.com/pdfluent/pdfluent) · [Licence (MIT)](https://github.com/pdfluent/pdfluent/blob/HEAD/LICENSE)
 
 Step-by-step guides for editing, filling, signing and checking PDFs in the editor: [pdfluent.com/guides](https://pdfluent.com/guides/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=editor_guides).
 
